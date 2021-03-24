@@ -25,7 +25,23 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 ![](https://user-images.githubusercontent.com/77810354/112323436-c93ebf80-8c7f-11eb-9fd9-c075a95e2947.PNG)
 
+## Steps to read the text file for extracting words and list
 
+1.Reading the data in the NY times text file which is in the path /content/drive/MyDrive/Warm-up Project_Prin of Big Data Mgmt/nytimes_news_articles.txt
+
+2. Adding the text to CSV file to perform operations.
+
+3.Initialized variable new_list(list) for storing all the data from the text file in the form of a list.
+
+4.Initialized count(int) variable for storing the word count
+
+5.Initialized  first_url(int) vairaible for extracting the URLs
+ 
+6.Initialized current_doc(string) variable for storing the text in the form of string
+
+7.Initialized  lines_list(list) for storing the text in the form of a list
+
+8.Appending the list of data(URL wise) using for loop 
 
 
 
