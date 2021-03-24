@@ -23,7 +23,7 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 ![](https://user-images.githubusercontent.com/77810354/112323436-c93ebf80-8c7f-11eb-9fd9-c075a95e2947.PNG)
 
-## Steps to read the text file for extracting words and list
+## Steps to read the text file for extracting words and storing the text in list
 
 1.Reading the data in the NY times text file which is in the path /content/drive/MyDrive/Warm-up Project_Prin of Big Data Mgmt/nytimes_news_articles.txt
 
