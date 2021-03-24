@@ -65,4 +65,4 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 Plotting the Histogram size of news articles with a number of words in each article belongs to the US Politics using pandas object. DataFrame The pandas object holding the data.
 
-![](https://user-images.githubusercontent.com/77810354/112323432-c93ebf80-8c7f-11eb-8963-d75f33d6e2ed.PNG)
+![](https://user-images.githubusercontent.com/77810354/112351233-b506bc80-8c97-11eb-8cbd-5bb7ebb4a629.PNG)
