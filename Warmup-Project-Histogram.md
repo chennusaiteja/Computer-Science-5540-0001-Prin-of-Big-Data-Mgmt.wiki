@@ -55,7 +55,14 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 ![](https://user-images.githubusercontent.com/77810354/112323427-c80d9280-8c7f-11eb-969b-9fb50fe8fb25.PNG)
 
-Removing stop words from the list in the article file
+### Removing stop words from the list in the article file
 
 ![](https://user-images.githubusercontent.com/77810354/112323428-c8a62900-8c7f-11eb-9498-2509ec9bc06e.PNG)
 
+![](https://user-images.githubusercontent.com/77810354/112323429-c8a62900-8c7f-11eb-93db-295c839b1347.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/112323430-c8a62900-8c7f-11eb-92f5-554288fa3d1f.PNG))
+
+PLotting the Histogram size of news articles using pandas object. DataFrame The pandas object holding the data.
+
+![](https://user-images.githubusercontent.com/77810354/112323432-c93ebf80-8c7f-11eb-8963-d75f33d6e2ed.PNG)
