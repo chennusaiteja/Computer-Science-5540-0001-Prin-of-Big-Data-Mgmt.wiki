@@ -47,8 +47,10 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 ![](https://user-images.githubusercontent.com/77810354/112323424-c80d9280-8c7f-11eb-8669-423851a75f70.PNG)
 
-Stopwords downloaded from the nltk package and stored in stop(list) variable
+### Stopwords downloaded from the nltk package and stored in stop(list) variable
 
 ![](https://user-images.githubusercontent.com/77810354/112323435-c93ebf80-8c7f-11eb-8f7d-49374bdd0b32.PNG)
 
+### Displaying Stopwords
 
+![](https://user-images.githubusercontent.com/77810354/112323427-c80d9280-8c7f-11eb-969b-9fb50fe8fb25.PNG)
