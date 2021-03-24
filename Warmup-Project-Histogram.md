@@ -6,3 +6,11 @@ A histogram is basically used to represent data provided in a form of some group
 
 Generating a Histogram of the size of news articles under the news category ‘US politics’.
 
+# Dataset used:
+
+https://www.kaggle.com/nzalake52/new-york-times-articles
+
+
+
+
+
