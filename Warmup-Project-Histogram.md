@@ -14,8 +14,6 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 ### Importing required libraries like pandas, nltk(stopwords)
 
-![](https://user-images.githubusercontent.com/77810354/112323439-c93ebf80-8c7f-11eb-96e7-f2d99c4dc143.PNG)
-
 ### Mounting google drive for reading text file to perform multiple operations
 
 ![](https://user-images.githubusercontent.com/77810354/112323420-c774fc00-8c7f-11eb-99a6-4c2b7ade24e8.PNG)
@@ -43,7 +41,5 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 8.Appending the list of data(URL wise) using for loop 
 
-![]((https://user-images.githubusercontent.com/77810354/112323422-c80d9280-8c7f-11eb-89ef-6f5c06327936.PNG)
-
-
+![](https://user-images.githubusercontent.com/77810354/112323422-c80d9280-8c7f-11eb-89ef-6f5c06327936.PNG)
 
