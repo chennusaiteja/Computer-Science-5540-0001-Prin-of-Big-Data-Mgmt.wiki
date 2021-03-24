@@ -1,1 +1,8 @@
 # Histogram
+
+A histogram is basically used to represent data provided in a form of some groups. It is an accurate method for the graphical representation of numerical data distribution. It is a type of bar plot where the X-axis represents the bin ranges while the Y-axis gives information about frequency.
+
+# Project Description:
+
+Generating a Histogram of the size of news articles under the news category ‘US politics’.
+
