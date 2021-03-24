@@ -43,3 +43,12 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 ![](https://user-images.githubusercontent.com/77810354/112323422-c80d9280-8c7f-11eb-89ef-6f5c06327936.PNG)
 
+### Created column doc_data for storing the text in the form of list
+
+![](https://user-images.githubusercontent.com/77810354/112323424-c80d9280-8c7f-11eb-8669-423851a75f70.PNG)
+
+Stopwords downloaded from the nltk package and stored in stop(list) variable
+
+![](https://user-images.githubusercontent.com/77810354/112323435-c93ebf80-8c7f-11eb-8f7d-49374bdd0b32.PNG)
+
+
