@@ -18,11 +18,13 @@ Importing required libraries like pandas, nltk(stopwords)
 
 Mounting google drive for reading text file to perform multiple operations
 
-![](https://user-images.githubusercontent.com/77810354/112323436-c93ebf80-8c7f-11eb-9fd9-c075a95e2947.PNG)
+![](https://user-images.githubusercontent.com/77810354/112323420-c774fc00-8c7f-11eb-99a6-4c2b7ade24e8.PNG)
+
 
 Uploading the NY times in the path 
 
-![](https://user-images.githubusercontent.com/77810354/112323420-c774fc00-8c7f-11eb-99a6-4c2b7ade24e8.PNG)
+![](https://user-images.githubusercontent.com/77810354/112323436-c93ebf80-8c7f-11eb-9fd9-c075a95e2947.PNG)
+
 
 
 
