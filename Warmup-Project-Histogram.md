@@ -41,7 +41,7 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 8.Appending the list of data(URL wise) using for loop 
 
-![](https://user-images.githubusercontent.com/77810354/112323422-c80d9280-8c7f-11eb-89ef-6f5c06327936.PNG)
+![](https://user-images.githubusercontent.com/77810354/112347694-14af9880-8c95-11eb-82e5-588a2442ecd6.PNG)
 
 ### Created column doc_data for storing the text in the form of list
 
