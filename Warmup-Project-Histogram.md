@@ -43,5 +43,7 @@ https://www.kaggle.com/nzalake52/new-york-times-articles
 
 8.Appending the list of data(URL wise) using for loop 
 
+![]((https://user-images.githubusercontent.com/77810354/112323422-c80d9280-8c7f-11eb-89ef-6f5c06327936.PNG)
+
 
 
